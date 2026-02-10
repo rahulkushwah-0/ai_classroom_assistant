@@ -1,11 +1,11 @@
 [project]
-name = "classroomassit"
-version = "0.1.0"
+name = "classroomassist"
+version = "0.2.0"
 description = "Voice-driven AI classroom assistant framework with LLM, FAISS search, and training utilities."
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [
-  { name = "Rahul", email = "rahulkushwah7477rk@gmail.com" },
+  { name = "Rahul Kushwah", email = "rahulkushwah7477rk@gmail.com" },
 ]
 license = { text = "MIT" }
 dependencies = [
@@ -22,11 +22,11 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://example.com/classroomassit"
-Repository = "https://example.com/classroomassit.git"
+Homepage = "https://github.com/rahulkushwah7477/ai_classroom_assist"
+Repository = "https://github.com/rahulkushwah7477/ai_classroom_assist"
 
 [project.scripts]
-classroomassit = "classroomassit.cli.main:main"
+classroomassist = "classroomassist.cli.main:main"
 
 [build-system]
 requires = ["setuptools>=61", "wheel"]
@@ -34,5 +34,5 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["classroomassit*"]
+include = ["classroomassist*"]
 

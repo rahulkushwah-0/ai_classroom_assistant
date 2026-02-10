@@ -1,7 +1,6 @@
-classroomassit
-==============
+# classroomassist
 
-`classroomassit` is a reusable Python framework for building AI-powered classroom assistants.
+`classroomassist` is a reusable Python framework for building AI-powered classroom assistants.
 It provides:
 
 - Core teaching and Q&A session orchestration
@@ -14,7 +13,7 @@ It provides:
 ## Installation
 
 ```bash
-pip install classroomassit
+pip install classroomassist
 ```
 
 ## Quick start
@@ -22,13 +21,13 @@ pip install classroomassit
 ### CLI
 
 ```bash
-classroomassit run
+classroomassist run
 ```
 
 ### Python
 
 ```python
-from classroomassit import create_app
+from classroomassist import create_app
 
 app = create_app()
 ```
@@ -36,6 +35,5 @@ app = create_app()
 ### Module
 
 ```bash
-python -m classroomassit
+python -m classroomassist
 ```
-
