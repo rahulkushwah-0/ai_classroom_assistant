@@ -1,0 +1,10 @@
+openai
+speechrecognition
+pyaudio
+pyttsx3
+requests
+numpy
+faiss-cpu
+sentence-transformers
+fastapi
+uvicorn[standard]

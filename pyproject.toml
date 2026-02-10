@@ -1,0 +1,38 @@
+[project]
+name = "classroomassit"
+version = "0.1.0"
+description = "Voice-driven AI classroom assistant framework with LLM, FAISS search, and training utilities."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "Rahul", email = "rahulkushwah7477rk@gmail.com" },
+]
+license = { text = "MIT" }
+dependencies = [
+  "openai",
+  "speechrecognition",
+  "pyaudio",
+  "pyttsx3",
+  "requests",
+  "numpy",
+  "faiss-cpu",
+  "sentence-transformers",
+  "fastapi",
+  "uvicorn[standard]",
+]
+
+[project.urls]
+Homepage = "https://example.com/classroomassit"
+Repository = "https://example.com/classroomassit.git"
+
+[project.scripts]
+classroomassit = "classroomassit.cli.main:main"
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["classroomassit*"]
+
